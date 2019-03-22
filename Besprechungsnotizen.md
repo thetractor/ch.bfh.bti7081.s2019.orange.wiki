@@ -28,6 +28,8 @@ Als erstes haben wir uns alle einzeln unsere Fragen auf Post-its notiert und die
 
 Anschliessend haben wir die Post-its kategorisiert und innerhalb der Kategorie die Post-its gruppiert:
 ![Post-it Gruppen](https://i.imgur.com/9zygOq9.jpg)
+Daraus haben sich die folgenden sieben Kategorien ergeben: Arzt, Kommunikation, Behandlung, Daten, Sitzung, Hilfsmittel und non-functional/domain.
+
 Hier findet sich als Beispiel die Kategorie "Behandlung":
 ![Kategorie Behandlung](https://i.imgur.com/GcysV3p.jpg)
 
@@ -36,8 +38,8 @@ Hier findet sich als Beispiel die Kategorie "Behandlung":
 * Behandlung: Wie sieht eine langjährige Benahdlung aus? Wie startet sie und wie endet sie? 
 * Sitzung: Wie läuft eine Sitzung ab (inkl. Vor und Nacharbeit)?
 * Daten: Welche Daten existieren und wo werden sie allenfalls erfasst?
-* Hilfsmittel: Welche Hilfsmittel gibt es und welche fehlen (repetitive/analoge Task)?
-* Kommunikation: Wie und mit welchem Perteien wir kommuniziert?
+* Hilfsmittel: Welche Hilfsmittel gibt es und welche fehlen (repetitive/analoge Tasks)?
+* Kommunikation: Wie und mit welchem Parteien wir kommuniziert?
 
 **Beschluss:**
 * [@thetractor](https://github.com/thetractor)/[@21adrian1996](https://github.com/21adrian1996): Termin für Interview mit IT Leiter und Arzt vereinbaren
