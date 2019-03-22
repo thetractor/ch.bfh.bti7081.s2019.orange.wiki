@@ -5,10 +5,10 @@
 
 **Kurzprotokoll:**
 
-**Beschluss:**
+**Beschluss und offene Taks:**
 
 ## Freitag 22. März 2019
-**Thema:** Interview definieren
+**Thema:** Interviews und Fragen definieren
 
 **Teilnehmer:** alle
 
@@ -37,9 +37,9 @@ Für das Gespräch mit der Psychologiestudentin werden die selben Frage als Grun
 * Hilfsmittel: Welche Hilfsmittel gibt es und welche fehlen (repetitive/analoge Tasks)?
 * Kommunikation: Wie und mit welchem Parteien wir kommuniziert?
 
-**Beschluss:**
-* [@thetractor](https://github.com/thetractor)/[@21adrian1996](https://github.com/21adrian1996): Termin für Interview mit IT Leiter und Arzt vereinbaren
-* [@WTFisOssi](https://github.com/WTFisOssi)/[YannisSchmutz](https://github.com/YannisSchmutz): Termin für Interview mit Psychologiestudentin vereinbaren
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor)/[@21adrian1996](https://github.com/21adrian1996): Termin für Interview mit IT Leiter und Arzt vereinbaren (bis Montag)
+* [@WTFisOssi](https://github.com/WTFisOssi)/[YannisSchmutz](https://github.com/YannisSchmutz): Termin für Interview mit Psychologiestudentin vereinbaren (bis Montag)
 
 ## Mittwoch 20. März 2019
 **Thema:** Interview Partner und Einstieg ins Design Thinking
@@ -51,9 +51,9 @@ Für das Gespräch mit der Psychologiestudentin werden die selben Frage als Grun
 Zuerst wurde besprochen, mit welcher Person das Interview geführt werden soll. Die Optionen dazu waren eine Psychologiestudentin, die einmal in der Alkoholstelle gearbeitet hat und der IT Leiter einer Klinik. Da die Vermutung aufkam das der IT Leiter einen Arzt zum Interview holen könnte, haben wir uns für diese Variante entschieden. Jedoch wurde auch beschlossen, dass mit der Psychologiestudentin ebenfalls ein Interview geführt wird, damit wir auch im Falle einer Absage des vom IT Leiter vorgeschlagenen Arztes die notwendingen Infos erhalten.
 Für das Desing Thinking wurde entschiden, dass erste Meeting am kommenden Freitag zu halten.
 
-**Beschluss:**
-* [@thetractor](https://github.com/thetractor): Anfrage für Interview mit IT Leiter und Arzt
-* [@WTFisOssi](https://github.com/WTFisOssi): Anfrage für Interview mit Psychologiestudentin
-* [@21adrian1996](https://github.com/21adrian1996): Verfassen des Protokolles
-* [@thetractor](https://github.com/thetractor): Organisation Post-its
-* alle: Gedanken zum Design Thinking machen, Meeting am Freitag
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor): Anfrage für Interview mit IT Leiter und Arzt (bis Freitag)
+* [@WTFisOssi](https://github.com/WTFisOssi): Anfrage für Interview mit Psychologiestudentin (bis Freitag)
+* [@21adrian1996](https://github.com/21adrian1996): Verfassen des Protokolles (bis Freitag)
+* [@thetractor](https://github.com/thetractor): Organisation Post-its (bis Freitag)
+* alle: Gedanken zum Design Thinking machen, Meeting am Freitag (bis Freitag)
