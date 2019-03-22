@@ -26,12 +26,16 @@ Lars konnte mit dem IT Leiter vereinbaren, dass wir einen Termin mit Ihm und ein
 Als erstes haben wir uns alle einzeln unsere Fragen auf Post-its notiert und diese anschliessend einander vorgestellt und an eine Wand geklebt.
 ![Post-it Wand](https://i.imgur.com/ZRGcV2m.jpg)
 
-Anschliessend haben wir die Post-its kategorisiert und innerhalb der Kategorie die Post-its gruppiert:
+Anschliessend haben wir die Post-its kategorisiert und innerhalb der Kategorie die Post-its nach Fragegruppe gruppiert:
 ![Post-it Gruppen](https://i.imgur.com/9zygOq9.jpg)
 Daraus haben sich die folgenden sieben Kategorien ergeben: Arzt, Kommunikation, Behandlung, Daten, Sitzung, Hilfsmittel und non-functional/domain.
 
 Hier findet sich als Beispiel die Kategorie "Behandlung":
 ![Kategorie Behandlung](https://i.imgur.com/GcysV3p.jpg)
+
+Anschliessend haben wir alle jeweils vier Stimmen erhalten, die wir pro Fragegruppe abgeben konnten. Diese sind auf dem Whiteboard mit Strichen gekennzeichnet. Dadurch konnten wir die wichtigste Frage pro Kategorie identifizieren. Zudem wurde die Kategorie non-functional/domain vorerst ignoriert, da sie für das Gespräch mit dem Arzt zu wenig relevant ist.
+Wir haben uns entschieden pro Kategorie eine Frage zu stellen und im Anschluss die Folgefragen sponta zu formulieren, damit ein offenes Gespräch entsteht.
+Für das Gespräch mit der Psychologiestudentin werden die selben Frage als Grundlage verwendet, jedoch soll dies nur als zusätzlich Auskunft und Abgleich dienen.
 
 ***Darus entstandene Fragen***
 * Arzt: Wie sieht der Tagesablauf aus und was stört dabei?
