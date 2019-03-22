@@ -14,7 +14,7 @@ Für das Desing Thinking wurde entschiden, dass erste Meeting am kommenden Freit
 * Gedanken zum Design Thinking machen, Meeting am Freitag
 
 ## Freitag 22. März 2019
-**Thema:** Design Thinking
+**Thema:** Interview defineiren
 
 **Teilnehmer:** alle
 
@@ -26,5 +26,14 @@ Für das Desing Thinking wurde entschiden, dass erste Meeting am kommenden Freit
 * Daten: Welche Daten existieren und wo werden sie allenfalls erfasst?
 * Hilfsmittel: Welche Hilfsmittel gibt es und welche fehlen (repetitive/analoge Task)?
 * Kommunikation: Wie und mit welchem Perteien wir kommuniziert?
+
+**Beschluss:**
+
+## Montag 25. März 2019
+**Thema:** Design Thinking
+
+**Teilnehmer:** TBD
+
+**Kurzprotokoll:**
 
 **Beschluss:**
