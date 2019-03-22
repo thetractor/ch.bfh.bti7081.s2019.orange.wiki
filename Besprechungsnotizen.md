@@ -3,7 +3,9 @@
 
 **Teilnehmer:** alle
 
-**Kurzprotokoll:** Zuerst wurde besprochen, mit welcher Person das Interview geführt werden soll. Die Optionen dazu waren eine Psychologiestudentin, die einmal in der Alkoholstelle gearbeitet hat und der IT Leiter einer Klinik. Da die Vermutung aufkam das der IT Leiter einen Arzt zum Interview holen könnte, haben wir uns für diese Variante entschieden. Jedoch wurde auch beschlossen, dass mit der Psychologiestudentin ebenfalls ein Interview geführt wird, damit wir auch im Falle einer Absage des vom IT Leiter vorgeschlagenen Arztes die notwendingen Infos erhalten.
+**Kurzprotokoll:** 
+
+Zuerst wurde besprochen, mit welcher Person das Interview geführt werden soll. Die Optionen dazu waren eine Psychologiestudentin, die einmal in der Alkoholstelle gearbeitet hat und der IT Leiter einer Klinik. Da die Vermutung aufkam das der IT Leiter einen Arzt zum Interview holen könnte, haben wir uns für diese Variante entschieden. Jedoch wurde auch beschlossen, dass mit der Psychologiestudentin ebenfalls ein Interview geführt wird, damit wir auch im Falle einer Absage des vom IT Leiter vorgeschlagenen Arztes die notwendingen Infos erhalten.
 Für das Desing Thinking wurde entschiden, dass erste Meeting am kommenden Freitag zu halten.
 
 **Beschluss:**
@@ -19,11 +21,17 @@ Für das Desing Thinking wurde entschiden, dass erste Meeting am kommenden Freit
 **Teilnehmer:** alle
 
 **Kurzprotokoll:** 
+
 Lars konnte mit dem IT Leiter vereinbaren, dass wir einen Termin mit Ihm und einem leitenden Arzt ein Termin vereinbaren dürfen. Deshalb haben wir uns entschieden, in einem Workshop herauszufinden, welche Fragen wir stellen möchten.
 Als erstes haben wir uns alle einzeln unsere Fragen auf Post-its notiert und diese anschliessend einander vorgestellt und an eine Wand geklebt.
 ![Post-it Wand](https://i.imgur.com/ZRGcV2m.jpg)
 
-*** Darus entstandene Fragen ***
+Anschliessend haben wir die Post-its kategorisiert und innerhalb der Kategorie die Post-its gruppiert:
+![Post-it Gruppen](https://i.imgur.com/9zygOq9.jpg)
+Hier findet sich als Beispiel die Kategorie "Behandlung":
+![Kategorie Behandlung](https://i.imgur.com/GcysV3p.jpg)
+
+***Darus entstandene Fragen***
 * Arzt: Wie sieht der Tagesablauf aus und was stört dabei?
 * Behandlung: Wie sieht eine langjährige Benahdlung aus? Wie startet sie und wie endet sie? 
 * Sitzung: Wie läuft eine Sitzung ab (inkl. Vor und Nacharbeit)?
