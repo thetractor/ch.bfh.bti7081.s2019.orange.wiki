@@ -1,19 +1,11 @@
-## Mittwoch 20. März 2019
-**Thema:** Interview Partner und Einstieg ins Design Thinking
+## Montag 25. März 2019
+**Thema:** Design Thinking
 
-**Teilnehmer:** alle
+**Teilnehmer:** TBD
 
-**Kurzprotokoll:** 
-
-Zuerst wurde besprochen, mit welcher Person das Interview geführt werden soll. Die Optionen dazu waren eine Psychologiestudentin, die einmal in der Alkoholstelle gearbeitet hat und der IT Leiter einer Klinik. Da die Vermutung aufkam das der IT Leiter einen Arzt zum Interview holen könnte, haben wir uns für diese Variante entschieden. Jedoch wurde auch beschlossen, dass mit der Psychologiestudentin ebenfalls ein Interview geführt wird, damit wir auch im Falle einer Absage des vom IT Leiter vorgeschlagenen Arztes die notwendingen Infos erhalten.
-Für das Desing Thinking wurde entschiden, dass erste Meeting am kommenden Freitag zu halten.
+**Kurzprotokoll:**
 
 **Beschluss:**
-* [@thetractor](https://github.com/thetractor): Anfrage für Interview mit IT Leiter und Arzt
-* [@WTFisOssi](https://github.com/WTFisOssi): Anfrage für Interview mit Psychologiestudentin
-* [@21adrian1996](https://github.com/21adrian1996): Verfassen des Protokolles
-* [@thetractor](https://github.com/thetractor): Organisation Post-its
-* alle: Gedanken zum Design Thinking machen, Meeting am Freitag
 
 ## Freitag 22. März 2019
 **Thema:** Interview definieren
@@ -49,11 +41,19 @@ Für das Gespräch mit der Psychologiestudentin werden die selben Frage als Grun
 * [@thetractor](https://github.com/thetractor)/[@21adrian1996](https://github.com/21adrian1996): Termin für Interview mit IT Leiter und Arzt vereinbaren
 * [@WTFisOssi](https://github.com/WTFisOssi): Termin für Interview mit Psychologiestudentin vereinbaren
 
-## Montag 25. März 2019
-**Thema:** Design Thinking
+## Mittwoch 20. März 2019
+**Thema:** Interview Partner und Einstieg ins Design Thinking
 
-**Teilnehmer:** TBD
+**Teilnehmer:** alle
 
-**Kurzprotokoll:**
+**Kurzprotokoll:** 
+
+Zuerst wurde besprochen, mit welcher Person das Interview geführt werden soll. Die Optionen dazu waren eine Psychologiestudentin, die einmal in der Alkoholstelle gearbeitet hat und der IT Leiter einer Klinik. Da die Vermutung aufkam das der IT Leiter einen Arzt zum Interview holen könnte, haben wir uns für diese Variante entschieden. Jedoch wurde auch beschlossen, dass mit der Psychologiestudentin ebenfalls ein Interview geführt wird, damit wir auch im Falle einer Absage des vom IT Leiter vorgeschlagenen Arztes die notwendingen Infos erhalten.
+Für das Desing Thinking wurde entschiden, dass erste Meeting am kommenden Freitag zu halten.
 
 **Beschluss:**
+* [@thetractor](https://github.com/thetractor): Anfrage für Interview mit IT Leiter und Arzt
+* [@WTFisOssi](https://github.com/WTFisOssi): Anfrage für Interview mit Psychologiestudentin
+* [@21adrian1996](https://github.com/21adrian1996): Verfassen des Protokolles
+* [@thetractor](https://github.com/thetractor): Organisation Post-its
+* alle: Gedanken zum Design Thinking machen, Meeting am Freitag
