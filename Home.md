@@ -1,1 +1,6 @@
-Welcome to the ch.bfh.bti7081.s2019.orange wiki!
+## Projektinfos
+In diesem Wiki werden laufend die Infos zum Projekt ergänzt.
+
+### Protokolle für Meetings
+Die Besprechungsprotokolle finden sich auf folgender Seite:
+[Besprechungsnotizen](s2019.orange/wiki/Besprechungsnotizen)
