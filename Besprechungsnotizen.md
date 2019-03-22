@@ -39,7 +39,7 @@ Für das Gespräch mit der Psychologiestudentin werden die selben Frage als Grun
 
 **Beschluss:**
 * [@thetractor](https://github.com/thetractor)/[@21adrian1996](https://github.com/21adrian1996): Termin für Interview mit IT Leiter und Arzt vereinbaren
-* [@WTFisOssi](https://github.com/WTFisOssi): Termin für Interview mit Psychologiestudentin vereinbaren
+* [@WTFisOssi](https://github.com/WTFisOssi)/[YannisSchmutz](https://github.com/YannisSchmutz): Termin für Interview mit Psychologiestudentin vereinbaren
 
 ## Mittwoch 20. März 2019
 **Thema:** Interview Partner und Einstieg ins Design Thinking
