@@ -13,6 +13,7 @@
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Wir haben uns zuerst gegenseitig über den Stand der Arbeiten informiert. Dabei haben wir festgestellt, dass wir mit unseren Ideen auf dem richtigen Weg sind. Dies hat das Interview gezeigt. Denoch konnten im Interview weitere Ideen gesammelt werden. Im Anschluss haben wir den Design Thinking Prozess weiter ausgeführt (Auswertung Interview, Definition Personas, weitere Boards und Prototypen). Dabei haben wir festgestellt, dass wir vergessen haben, den Scope niederzuschreiben, obwohl wir diesen gemeinsam besprochen hatten. Dies haben wir direkt nachgeholt.
 Zum Schluss haben wir ein Google Docs erstellt, in welchem alle einen Teil unserer Arbeit dokumentiern können. Diese Teile haben wir jeweils zugewiesen, damit jeder weiss, was seine Aufgabe ist.
 
