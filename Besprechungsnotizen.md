@@ -1,4 +1,4 @@
-## Freitag 29. März 2019
+## Montag 1. April 2019
 **Thema:** TBD
 
 **Teilnehmer:** TBD
@@ -7,10 +7,23 @@
 
 **Beschluss und offene Taks:**
 
+## Freitag 29. März 2019
+**Thema:** Abschluss Design Thinking
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+
+Wir haben beim Abschlissen der Präsentation festgestellt, dass wir den Validate Schritt nicht gut genug durchgeführt haben. Deshalb haben wir dies nachgeholt indem wir jeweils positive und negative Punkte pro Prototyp notiert haben. Diese haben wir im Anschluss niedergeschriben und die beste Option aufgrund dieser Erkenntnis erkoren.
+Dann haben wir kurz das Dokument sowie die Präsentation besprochen und unser Wissen abgeglichen.
+In der zweiten Stunde konnten wir im Anschluss unsere Präsentation durchführen und die Resultate vorstellen.
+
+**Beschluss und offene Taks:**
+* aktuelle keine offenen Tasks
 ## Mittwoch 27. März 2019
 **Thema:** Design Thinking
 
-**Teilnehmer:** alle
+**Teilnehmer:** alle ausser [@thetractor](https://github.com/thetractor) (Krankheit)
 
 **Kurzprotokoll:**
 
@@ -18,12 +31,15 @@ Wir haben uns zuerst gegenseitig über den Stand der Arbeiten informiert. Dabei 
 Zum Schluss haben wir ein Google Docs erstellt, in welchem alle einen Teil unserer Arbeit dokumentiern können. Diese Teile haben wir jeweils zugewiesen, damit jeder weiss, was seine Aufgabe ist.
 
 **Beschluss und offene Taks:**
-* alle: Dokumentation verfassen, Präsentation vorbereiten
+* alle: Dokumentation abschliessen
+* [@thetractor](https://github.com/thetractor): Dokumentation gegenprüfeb sobald fertig, Formatierungen und Inhalt prüfen
+* alle: Präsentation vorbereiten
+* [@YannisSchmutz](https://github.com/YannisSchmutz): Präsentation abschliessen
 
 ## Montag 25. März 2019
 **Thema:** Design Thinking
 
-**Teilnehmer:** alle
+**Teilnehmer:** alle ausser [@WTFisOssi](https://github.com/WTFisOssi) (Vorbereitung Interview)
 
 **Kurzprotokoll:**
 
