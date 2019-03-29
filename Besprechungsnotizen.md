@@ -27,7 +27,7 @@ Zum Schluss haben wir ein Google Docs erstellt, in welchem alle einen Teil unser
 
 **Kurzprotokoll:**
 
-Zuerst haben wir die beiden Interviews besprochen. Leider ist der Arzt sehr beschäftigt und hat für uns keinen passenden Termin gefunden. Dafür konnte mit der Psychologiestudentin ein Termin gefunden werden. Dieser findet heute um 18 Uhr statt. [@WTFisOssi](https://github.com/WTFisOssi) und [@YannisSchmutz](https://github.com/YannisSchmutz)haben sich deshalb nach um 17:40 auf den Weg zum Interview gemacht. Da wir uns unsicher waren wie wir ohne die Resultate des Interviews weiterarbeiten sollen, haben wir bei unserem Dotzent nachgefragt. Er gab uns den Tipp, bereits mit einer Iteration Storyboards und Prototypen zu starten. Dies taten wir im Anschluss, nach einem Brainstorming dann auch.
+Zuerst haben wir die beiden Interviews besprochen. Leider ist der Arzt sehr beschäftigt und hat für uns keinen passenden Termin gefunden. Dafür konnte mit der Psychologin ein Termin gefunden werden. Dieser findet heute um 18 Uhr statt. [@WTFisOssi](https://github.com/WTFisOssi) und [@YannisSchmutz](https://github.com/YannisSchmutz)haben sich deshalb nach um 17:40 auf den Weg zum Interview gemacht. Da wir uns unsicher waren wie wir ohne die Resultate des Interviews weiterarbeiten sollen, haben wir bei unserem Dotzent nachgefragt. Er gab uns den Tipp, bereits mit einer Iteration Storyboards und Prototypen zu starten. Dies taten wir im Anschluss, nach einem Brainstorming dann auch.
 Beim Brainstorming haben wir mögliche Stories gesucht und mittels Post-Its notiert.
 
 Da wir nicht ganz fertig wurden mit den Prototypen, haben wir dies als offenen Task definiert.
