@@ -14,20 +14,26 @@
 **Kurzprotokoll:**
 
 **Beschluss und offene Taks:**
-
+* [@thetractor](https://github.com/thetractor): -
+* [@YannisSchmutz](https://github.com/YannisSchmutz): -
+* [@WTFisOssi](https://github.com/WTFisOssi): -
+* [@21adrian1996](https://github.com/21adrian1996): -
+* [@8BitStone](https://github.com/8BitStone): -
+* [@cableTiger](https://github.com/cableTiger): -
 
 ## Mittwoch 3. April 2019
 **Thema:** Umsetzung Task 2
 
-**Teilnehmer:** alle ausser Gian
+**Teilnehmer:** alle ausser [@cableTiger](https://github.com/cableTiger) (akutes Heimweh)
 
 **Kurzprotokoll:**
+Wir haben die definierten Task besprochen und festgestellt, dass alle ihre Tasks erfüllt haben. Deshalb haben wir die nächsten Schritte und daraus Tasks verfasst und diese verteilt. Im Anschluss haben wir einzeln an den Tasks gearbeitet.
 
 **Beschluss und offene Taks:**
 * [@thetractor](https://github.com/thetractor): Kapitel Non-functional & Domain fertigstellen
 * [@YannisSchmutz](https://github.com/YannisSchmutz): Kapitel Systemarchitektur erstellen
 * [@WTFisOssi](https://github.com/WTFisOssi): Zielbestimmung & funktionale Anforderungen (Detail)
-* [@21adrian1996](https://github.com/21adrian1996): Ent.Umgebung, (Abnahme)Testkonzept (vorlage), Protokoll
+* [@21adrian1996](https://github.com/21adrian1996): Kapitel Entwicklungsumgebung, (Abnahme)Testkonzept (Vorlage) und Verfassen des Protokoll
 * [@8BitStone](https://github.com/8BitStone): Zielbestimmung & funktionale Anforderungen (Detail)
 * [@cableTiger](https://github.com/cableTiger): Use-Cases Diagramme digitalisieren
 
@@ -38,11 +44,11 @@
 
 **Kurzprotokoll:**
 
-Zuerst haben wir gemeinsam besprochen, mit welchen ProtoTypen wir nun konkret weiterarbeiten wollen. WIr haben uns hier vorwiegend für die Zieldefiniton und die Rückfragefunktion entschieden. Danach haben wir den neuen Task gemeinsam besprochen und definiert, welche Arbeiten dabei anfallen. Diese haben wir aufgetilt und im Anschluss einzel oder im Team erarbeitet.
+Zuerst haben wir gemeinsam besprochen, mit welchen Prototypen wir nun konkret weiterarbeiten wollen. Wir haben uns hier vorwiegend für die Zieldefiniton und die Rückfragefunktion entschieden. Danach haben wir den neuen Task gemeinsam besprochen und definiert, welche Arbeiten dabei anfallen. Diese haben wir aufgetilt und im Anschluss einzel oder im Team erarbeitet.
 
 Zudem haben wir noch die Rückmeldung zum ersten Task erhalten:
-Doku: 18/20 (ausführliche Interviews, realitätsnahe Personas, guter Prototyp, fehlende Recherche)
-Präsi: 4/5 (Zeitüberschreitung, Brainstorming eher unnötig, ansonsten gut und detailiert)
+* Doku: 18/20 (ausführliche Interviews, realitätsnahe Personas, guter Prototyp, fehlende Recherche)
+* Präsi: 4/5 (Zeitüberschreitung, Brainstorming eher unnötig, ansonsten gut und detailiert)
 
 **Beschluss und offene Taks:**
 * [@thetractor](https://github.com/thetractor): Kapitel Anforderungen verfassen
