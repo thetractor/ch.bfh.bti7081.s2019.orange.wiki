@@ -1,4 +1,4 @@
-## Montag 1. April 2019
+## Montag 8. April 2019
 **Thema:** TBD
 
 **Teilnehmer:** TBD
@@ -6,6 +6,51 @@
 **Kurzprotokoll:**
 
 **Beschluss und offene Taks:**
+## Freitag 5. April 2019
+**Thema:** Umsetzung Task 2
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+
+**Beschluss und offene Taks:**
+
+
+## Mittwoch 3. April 2019
+**Thema:** Umsetzung Task 2
+
+**Teilnehmer:** alle ausser Gian
+
+**Kurzprotokoll:**
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor): Kapitel Non-functional & Domain fertigstellen
+* [@YannisSchmutz](https://github.com/YannisSchmutz): Kapitel Systemarchitektur erstellen
+* [@WTFisOssi](https://github.com/WTFisOssi): Zielbestimmung & funktionale Anforderungen (Detail)
+* [@21adrian1996](https://github.com/21adrian1996): Ent.Umgebung, (Abnahme)Testkonzept (vorlage), Protokoll
+* [@8BitStone](https://github.com/8BitStone): Zielbestimmung & funktionale Anforderungen (Detail)
+* [@cableTiger](https://github.com/cableTiger): Use-Cases Diagramme digitalisieren
+
+## Montag 1. April 2019
+**Thema:** Einarbeiten Task 2
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+
+Zuerst haben wir gemeinsam besprochen, mit welchen ProtoTypen wir nun konkret weiterarbeiten wollen. WIr haben uns hier vorwiegend für die Zieldefiniton und die Rückfragefunktion entschieden. Danach haben wir den neuen Task gemeinsam besprochen und definiert, welche Arbeiten dabei anfallen. Diese haben wir aufgetilt und im Anschluss einzel oder im Team erarbeitet.
+
+Zudem haben wir noch die Rückmeldung zum ersten Task erhalten:
+Doku: 18/20 (ausführliche Interviews, realitätsnahe Personas, guter Prototyp, fehlende Recherche)
+Präsi: 4/5 (Zeitüberschreitung, Brainstorming eher unnötig, ansonsten gut und detailiert)
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor): Kapitel Anforderungen verfassen
+* [@YannisSchmutz](https://github.com/YannisSchmutz): Dokumentvorlage erstellen
+* [@WTFisOssi](https://github.com/WTFisOssi): Use-Cases Diagramme erstellen
+* [@21adrian1996](https://github.com/21adrian1996): Use-Cases Diagramme erstellen
+* [@8BitStone](https://github.com/8BitStone): Use-Cases Diagramme erstellen
+* [@cableTiger](https://github.com/cableTiger): Use-Cases Diagramme erstellen
 
 ## Freitag 29. März 2019
 **Thema:** Abschluss Design Thinking
