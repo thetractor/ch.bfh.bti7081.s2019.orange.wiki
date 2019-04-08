@@ -13,6 +13,7 @@
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Das Testkonzept konnte abgeschlossen werden und somit ist das Dokumengt kurz vor seiner Finalisierung. Im Anschluss daran haben alle das Dokument validiert (geprüft auf Schreibfehler oder Unstimikeiten) und wir konnten die Präsentation gemeinsam erstellen.
 
 **Beschluss und offene Taks:**
