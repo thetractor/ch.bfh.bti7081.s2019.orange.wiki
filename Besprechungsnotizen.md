@@ -1,11 +1,23 @@
-## Montag 8. April 2019
-**Thema:** TBD
+## Mittwoch 10. April 2019
+**Thema:**
 
 **Teilnehmer:** TBD
 
 **Kurzprotokoll:**
 
 **Beschluss und offene Taks:**
+
+## Montag 8. April 2019
+**Thema:** Abschluss Task 2
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+Das Testkonzept konnte abgeschlossen werden und somit ist das Dokumengt kurz vor seiner Finalisierung. Im Anschluss daran haben alle das Dokument validiert (geprüft auf Schreibfehler oder Unstimikeiten) und wir konnten die Präsentation gemeinsam erstellen.
+
+**Beschluss und offene Taks:**
+* aktuell keine offenen Arbeiten bis zum nächsten Task
+
 ## Freitag 5. April 2019
 **Thema:** Umsetzung Task 2
 
@@ -13,13 +25,15 @@
 
 **Kurzprotokoll:**
 
+Wir haben die  erledigten Tasks besprochen und diese als abgeschlossen definiert. Im Anschluss daran hat jeder bei seinem vorher zugewiesenen Kapitel die notwendigen Anpassungen und Erweiterungen erledigt. Diese waren notwendig, da gewisse Kapitel teilweise voneinenader abhängig sind. Dabei fanden mehrere kleinere Gespräche zustande, zwischen den Personen der jeweiligen Kapitel statt. Diese halfen dazu, Abhängigkeiten zu finden und zu dokumentieren. Da mit Ausnahme des Testkonzeptes alles abgeschlossen werden konnte, wurden keine weiteren Task verteilt für Montag.
+
 **Beschluss und offene Taks:**
 * [@thetractor](https://github.com/thetractor): -
 * [@YannisSchmutz](https://github.com/YannisSchmutz): -
 * [@WTFisOssi](https://github.com/WTFisOssi): -
-* [@21adrian1996](https://github.com/21adrian1996): -
+* [@21adrian1996](https://github.com/21adrian1996): Fertigstellen Testkonzept
 * [@8BitStone](https://github.com/8BitStone): -
-* [@cableTiger](https://github.com/cableTiger): -
+* [@cableTiger](https://github.com/cableTiger): Fertigstellen Testkonzept und Überprüfung Dokument
 
 ## Mittwoch 3. April 2019
 **Thema:** Umsetzung Task 2
