@@ -19,6 +19,7 @@
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Aufteilung der Arbeit.
 
 Zudem haben wir noch die Rückmeldung zum zweiten und dritten Task erhalten:
