@@ -23,12 +23,14 @@
 Aufteilung der Arbeit.
 
 Zudem haben wir noch die Rückmeldung zum zweiten und dritten Task erhalten:
+
 Task 2: 14/15 Punkte (
 Grafiken: Symbole beschriften
 UseCases: Zu viele includes (Detailierungsgrad), nur ein UseCase Dia, Name mit Verb oben in Box
 NF-Anforderungen: nicht länger/flüssig -> unklar,
 Domain Anforderungen ist immer nicht funktional,
 GIT-Regeln sehr gut)
+
 Task 3: 5/5 Punkte
 
 **Beschluss und offene Taks:**
