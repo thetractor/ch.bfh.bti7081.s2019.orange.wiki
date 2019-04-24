@@ -1,12 +1,49 @@
-## Mittwoch 10. April 2019
-**Thema:**
+## Freitag 26. April 2019
+**Thema:** 
 
 **Teilnehmer:** TBD
 
 **Kurzprotokoll:**
 
 **Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor):
+* [@YannisSchmutz](https://github.com/YannisSchmutz):
+* [@WTFisOssi](https://github.com/WTFisOssi):
+* [@21adrian1996](https://github.com/21adrian1996):
+* [@8BitStone](https://github.com/8BitStone):
+* [@cableTiger](https://github.com/cableTiger):
 
+## Mittwoch 24. April 2019
+**Thema:** Task 4 - Domain-, Sequenz- und Klasdendiagramm
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor): Schlussprüfung
+* [@YannisSchmutz](https://github.com/YannisSchmutz): Sequenzdiagramm Rückfragen
+* [@WTFisOssi](https://github.com/WTFisOssi): Schlussprüfung
+* [@21adrian1996](https://github.com/21adrian1996): Klassendiagram
+* [@8BitStone](https://github.com/8BitStone): Domain Diagramm
+* [@cableTiger](https://github.com/cableTiger):
+Sequenzdiagram Ziele erfassen
+## Mittwoch 10. April 2019
+**Thema:** Dokument Review
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+Heute haben wir den dritten Task erhalten. Bei diesem geht es darum, dass in Task 2 erarbeitete Dokument von Team schwarz zu überprüfen. Deshalb haben wir dies im Anschluss untereinander aufgeteilt.
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor): Kapitel 5,6,7
+* [@YannisSchmutz](https://github.com/YannisSchmutz): Hilfe Kapitel 4 und Abschlussprüfung des Dokumentes
+* [@WTFisOssi](https://github.com/WTFisOssi): Kapitel 1,2,3,10
+* [@21adrian1996](https://github.com/21adrian1996): Kapitel 8,9
+* [@8BitStone](https://github.com/8BitStone): Konsistenzprüfung
+* [@cableTiger](https://github.com/cableTiger): Kapitel 4
+ 
 ## Montag 8. April 2019
 **Thema:** Abschluss Task 2
 
