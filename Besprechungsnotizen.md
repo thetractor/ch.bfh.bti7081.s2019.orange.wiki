@@ -48,10 +48,10 @@ Sequenzdiagramm Ziele erfassen (bis Sonntag 14 Uhr)
 Heute haben wir den dritten Task erhalten. Bei diesem geht es darum, dass in Task 2 erarbeitete Dokument von Team schwarz zu überprüfen. Deshalb haben wir dies im Anschluss untereinander aufgeteilt.
 
 **Beschluss und offene Taks:**
-* [@thetractor](https://github.com/thetractor): Kapitel 5,6,7
+* [@thetractor](https://github.com/thetractor): Kapitel 5, 6, 7
 * [@YannisSchmutz](https://github.com/YannisSchmutz): Hilfe Kapitel 4 und Abschlussprüfung des Dokumentes
-* [@WTFisOssi](https://github.com/WTFisOssi): Kapitel 1,2,3,10
-* [@21adrian1996](https://github.com/21adrian1996): Kapitel 8,9
+* [@WTFisOssi](https://github.com/WTFisOssi): Kapitel 1, 2, 3, 10
+* [@21adrian1996](https://github.com/21adrian1996): Kapitel 8, 9
 * [@8BitStone](https://github.com/8BitStone): Konsistenzprüfung
 * [@cableTiger](https://github.com/cableTiger): Kapitel 4
  
