@@ -20,27 +20,25 @@
 
 **Kurzprotokoll:**
 
-Aufteilung der Arbeit.
+Heute haben wir den vierten Task erhalten. Diesen haben wir sogleich aufgeteilt und die Deadlines definiert.
 
 Zudem haben wir noch die Rückmeldung zum zweiten und dritten Task erhalten:
 
-Task 2: 14/15 Punkte (
-Grafiken: Symbole beschriften
-UseCases: Zu viele includes (Detailierungsgrad), nur ein UseCase Dia, Name mit Verb oben in Box
+Task 2: 14/15 Punkte (grundsätzlich detailliert und gut. Verbesserungen: Symbole in den Grafiken beschriften, nur ein Use-Case Diagramm mit den beiden Use-Cases und keine "überflüssigen" Includes (falscher Detailierunhsgrad), Name des Use-Cases als Verb oben als Box ins Diagramm,
 NF-Anforderungen: nicht länger/flüssig -> unklar,
-Domain Anforderungen ist immer nicht funktional,
-GIT-Regeln sehr gut)
+Domain Anforderungen sind immer nicht funktional)
 
-Task 3: 5/5 Punkte
+Task 3: 5/5 Punkte (schönes Logo)
 
 **Beschluss und offene Taks:**
-* [@thetractor](https://github.com/thetractor): Schlussprüfung
-* [@YannisSchmutz](https://github.com/YannisSchmutz): Sequenzdiagramm Rückfragen
-* [@WTFisOssi](https://github.com/WTFisOssi): Schlussprüfung
-* [@21adrian1996](https://github.com/21adrian1996): Klassendiagram
-* [@8BitStone](https://github.com/8BitStone): Domain Diagramm
+* [@thetractor](https://github.com/thetractor): Schlussprüfung (Montag)
+* [@YannisSchmutz](https://github.com/YannisSchmutz): Sequenzdiagramm Rückfragen (bis Sonntag 14 Uhr)
+* [@WTFisOssi](https://github.com/WTFisOssi): Schlussprüfung (Montag)
+* [@21adrian1996](https://github.com/21adrian1996): Klassendiagramm (bis Sonntag Mitternacht)
+* [@8BitStone](https://github.com/8BitStone): Domain Diagramm (bis Samstag 16 Uhr)
 * [@cableTiger](https://github.com/cableTiger):
-Sequenzdiagram Ziele erfassen
+Sequenzdiagramm Ziele erfassen (bis Sonntag 14 Uhr)
+
 ## Mittwoch 10. April 2019
 **Thema:** Dokument Review
 
