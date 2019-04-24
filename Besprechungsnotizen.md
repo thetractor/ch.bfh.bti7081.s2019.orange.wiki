@@ -14,7 +14,7 @@
 * [@cableTiger](https://github.com/cableTiger):
 
 ## Mittwoch 24. April 2019
-**Thema:** Task 4 - Domain-, Sequenz- und Klasdendiagramm
+**Thema:** Task 4 - Domain-, Sequenz- und Klassendiagramm
 
 **Teilnehmer:** alle
 
