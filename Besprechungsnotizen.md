@@ -1,4 +1,4 @@
-## Freitag 26. April 2019
+## Freitag 03. Mai 2019
 **Thema:** 
 
 **Teilnehmer:** TBD
@@ -12,6 +12,28 @@
 * [@21adrian1996](https://github.com/21adrian1996):
 * [@8BitStone](https://github.com/8BitStone):
 * [@cableTiger](https://github.com/cableTiger):
+
+## Mittwoch 01. Mai 2019
+**Thema:** 
+
+**Teilnehmer:** TBD
+
+**Kurzprotokoll:**
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor):
+* [@YannisSchmutz](https://github.com/YannisSchmutz):
+* [@WTFisOssi](https://github.com/WTFisOssi):
+* [@21adrian1996](https://github.com/21adrian1996):
+* [@8BitStone](https://github.com/8BitStone):
+* [@cableTiger](https://github.com/cableTiger):
+
+## Montag 29. April 2019
+**Kurzprotokoll:** Theorie und Vorträge
+
+## Freitag 26. April 2019
+
+**Teilnehmer:** Theorie
 
 ## Mittwoch 24. April 2019
 **Thema:** Task 4 - Domain-, Sequenz- und Klassendiagramm
