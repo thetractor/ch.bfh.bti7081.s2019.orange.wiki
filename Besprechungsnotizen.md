@@ -34,6 +34,8 @@
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+Heute hatten wir Zeit die Task 5 und 6 zu beenden.
+Zudem haben wir noch die Rückmeldung zum vierten Task erhalten:
 Task4: Punkte 9/10
 Verbesserungspotenzial: Lebensbalken Sequenzdia, Assotiationen sind nicht zwangsläufig als Komposition zu zeichnen, Paket- und nicht Namespace Symbol verwenden im Klassendiagramm
 
@@ -51,6 +53,7 @@ Verbesserungspotenzial: Lebensbalken Sequenzdia, Assotiationen sind nicht zwangs
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+Wir haben die nächsten Tasks untereinander aufgeteilt und das Team besprochen.
 * Gewählt zum Scrum Master: [@thetractor](https://github.com/thetractor)
 
 **Beschluss und offene Taks:**
