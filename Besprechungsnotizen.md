@@ -1,4 +1,4 @@
-## Freitag 03. Mai 2019
+## Mittwoch 08. Mai 2019
 **Thema:** 
 
 **Teilnehmer:** TBD
@@ -12,21 +12,54 @@
 * [@21adrian1996](https://github.com/21adrian1996):
 * [@8BitStone](https://github.com/8BitStone):
 * [@cableTiger](https://github.com/cableTiger):
+
+## Montag 06. Mai 2019
+**Thema:** 
+
+**Teilnehmer:** TBD
+
+**Kurzprotokoll:**
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor):
+* [@YannisSchmutz](https://github.com/YannisSchmutz):
+* [@WTFisOssi](https://github.com/WTFisOssi):
+* [@21adrian1996](https://github.com/21adrian1996):
+* [@8BitStone](https://github.com/8BitStone):
+* [@cableTiger](https://github.com/cableTiger):
+
+## Freitag 03. Mai 2019
+**Thema:** 
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+Task4: Punkte 9/10
+Verbesserungspotenzial: Lebensbalken Sequenzdia, Assotiationen sind nicht zwangsläufig als Komposition zu zeichnen, Paket- und nicht Namespace Symbol verwenden im Klassendiagramm
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor): keine
+* [@YannisSchmutz](https://github.com/YannisSchmutz): keine
+* [@WTFisOssi](https://github.com/WTFisOssi): keine
+* [@21adrian1996](https://github.com/21adrian1996): Fertigstellung Klassendiagramk
+* [@8BitStone](https://github.com/8BitStone): keine
+* [@cableTiger](https://github.com/cableTiger): keine
 
 ## Mittwoch 01. Mai 2019
 **Thema:** 
 
-**Teilnehmer:** TBD
+**Teilnehmer:** alle
 
 **Kurzprotokoll:**
+* Gewählt zum Scrum Master: [@thetractor](https://github.com/thetractor)
 
 **Beschluss und offene Taks:**
-* [@thetractor](https://github.com/thetractor):
-* [@YannisSchmutz](https://github.com/YannisSchmutz):
-* [@WTFisOssi](https://github.com/WTFisOssi):
-* [@21adrian1996](https://github.com/21adrian1996):
-* [@8BitStone](https://github.com/8BitStone):
-* [@cableTiger](https://github.com/cableTiger):
+* [@thetractor](https://github.com/thetractor): Maven aufsetzen
+* [@YannisSchmutz](https://github.com/YannisSchmutz): User Stories (Task6)
+* [@WTFisOssi](https://github.com/WTFisOssi): User Stories (Task6)
+* [@21adrian1996](https://github.com/21adrian1996): UML (Task5)
+* [@8BitStone](https://github.com/8BitStone): UML (Task5)
+* [@cableTiger](https://github.com/cableTiger): User Stories (Task6)
 
 ## Montag 29. April 2019
 **Kurzprotokoll:** Theorie und Vorträge
