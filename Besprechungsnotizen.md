@@ -1,7 +1,12 @@
 ## Mittwoch 08. Mai 2019
 **Thema:** 
 
-**Teilnehmer:** TBD
+**Teilnehmer:**
+
+Task5: 8/10
+* Komponentendiagramm und Klassendiagramm noch zu high-level, aber sonst gut
+Task6: 10/10
+* Sehr gut!
 
 **Kurzprotokoll:**
 
