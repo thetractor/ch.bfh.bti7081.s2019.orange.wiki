@@ -37,11 +37,13 @@
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Nach dem heutigen Daily haben wir festgestellt, dass [@thetractor](https://github.com/thetractor), [@WTFisOssi](https://github.com/WTFisOssi), [@8BitStone](https://github.com/8BitStone) und [@21adrian1996](https://github.com/21adrian1996) sehr ähnliche Tasks haben, die besser gemeinsam gelößt werden sollten.
 Deshalb haben wir uns entschieden, diese soweit möglich gemeinsam zu erledigen bis am Freitag.
 Die anderen Task sind soweit klar und zum grösstenteil abgeschlossen, oder kurz vor Abschluss.
 
 **Beschluss und offene Taks:**
+
 Gemäss Sprint-Planing
 
 ## Freitag 10. Mai 2019
@@ -50,9 +52,11 @@ Gemäss Sprint-Planing
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Wir haben am Daily festgestellt, dass noch nicht alle mit Ihren Tasks begonnen haben, da die Einarbeit in Vaadin für die Meisten länger gedauert hat, als geplant. Jedoch waren weiterhin alle sicher, dass die im Sprint 1 zu erledigenden Arbeiten durchgeführt werden können.
 
 **Beschluss und offene Taks:**
+
 Gemäss Sprint-Planing
 
 ## Mittwoch 08. Mai 2019
@@ -61,6 +65,7 @@ Gemäss Sprint-Planing
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Heute haben wir mit dem Sprint 1 gestartet.
 Zudem haben wir die Rückmeldung zu Task 5 und 6 erhalten:
 Task5: 8/10
@@ -69,6 +74,7 @@ Task6: 10/10
 * Sehr gut!
 
 **Beschluss und offene Taks:**
+
 Gemäss Sprint-Planing
 
 ## Montag 06. Mai 2019
@@ -77,9 +83,11 @@ Gemäss Sprint-Planing
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Heute haben wir die erarbeiteten Inhalte Task 5 und 6 der Klasse präsentiert.
 
 **Beschluss und offene Taks:**
+
 Aktuell Keine
 
 ## Freitag 03. Mai 2019
@@ -88,6 +96,7 @@ Aktuell Keine
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Heute hatten wir Zeit die Task 5 und 6 zu beenden.
 Zudem haben wir noch die Rückmeldung zum vierten Task erhalten:
 Task4: Punkte 9/10
@@ -107,6 +116,7 @@ Verbesserungspotenzial: Lebensbalken Sequenzdia, Assotiationen sind nicht zwangs
 **Teilnehmer:** alle
 
 **Kurzprotokoll:**
+
 Wir haben die nächsten Tasks untereinander aufgeteilt und das Team besprochen.
 * Gewählt zum Scrum Master: [@thetractor](https://github.com/thetractor)
 
