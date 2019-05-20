@@ -52,7 +52,7 @@ Dabei ergaben sich die folgenden Kritiken:
 
 Deshalb haben wir die folgenden Veränderungen eingeführt:
 * Neu verwenden wir für die Sprintplanung Asana, da dies für die Zuweisung, sowie die Kommunikation in den Tasks einfacher und für uns verständlicher ist.
-* Jeweils am Monatag Zeit blocken für den Austausch untereinander
+* Jeweils am Montag Zeit blocken für den Austausch untereinander
 * Zweiergruppen bilden fürs Pairprogramming, diesen themenverwandte Task zuweisen
 * Nach Sprintplaning entscheidet die 2-Gruppe gemeinsam über Umsetzung, bevor die Realisierung startet
 
