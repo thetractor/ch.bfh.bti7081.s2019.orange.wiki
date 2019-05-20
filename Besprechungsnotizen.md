@@ -1,7 +1,7 @@
 ## Mittwoch 22. Mai 2019
 **Thema:** Weiterarbeit Sprint 2
 
-**Teilnehmer:** all
+**Teilnehmer:** TBD
 
 **Kurzprotokoll:**
 
@@ -16,7 +16,7 @@
 ## Montag 20. Mai 2019
 **Thema:** Weiterarbeit Sprint 2
 
-**Teilnehmer:** all
+**Teilnehmer:** alle
 
 **Kurzprotokoll:**
 
@@ -35,9 +35,11 @@
 
 **Kurzprotokoll:**
 
+
 _Review_
 
 Heute haben wir das Review mit dem PO durchgeführt. Dabei konnten wir alle Tasks im Sprint 1 abschliessen und die Demo erfolgreich zeigen. Zudem haben wir mit dem PO einige Details zur Implementierung besprochen.
+
 
 _Retro_
 
@@ -51,9 +53,10 @@ Dabei ergaben sich die folgenden Kritiken:
 Deshalb haben wir die folgenden Veränderungen eingeführt:
 * Neu verwenden wir für die Sprintplanung Asana, da dies für die Zuweisung, sowie die Kommunikation in den Tasks einfacher und für uns verständlicher ist.
 * Austausch mit anderen Teammitglieder über Erkenntnisse
-  ** Monatag Zeit blocken
-  ** Zweiergruppen bilden fürs Pairprogramming, diesen themenverwandte Task zuweisen
-  *** Nach Sprintplaning entscheidet die 2-Gruppe gemeinsam über Umsetzung, bevor die Realisierung startet
+** Monatag Zeit blocken
+** Zweiergruppen bilden fürs Pairprogramming, diesen themenverwandte Task zuweisen
+*** Nach Sprintplaning entscheidet die 2-Gruppe gemeinsam über Umsetzung, bevor die Realisierung startet
+
 
 _Planing_
 
