@@ -1,24 +1,4 @@
-## Mittwoch 08. Mai 2019
-**Thema:** 
-
-**Teilnehmer:**
-
-Task5: 8/10
-* Komponentendiagramm und Klassendiagramm noch zu high-level, aber sonst gut
-Task6: 10/10
-* Sehr gut!
-
-**Kurzprotokoll:**
-
-**Beschluss und offene Taks:**
-* [@thetractor](https://github.com/thetractor):
-* [@YannisSchmutz](https://github.com/YannisSchmutz):
-* [@WTFisOssi](https://github.com/WTFisOssi):
-* [@21adrian1996](https://github.com/21adrian1996):
-* [@8BitStone](https://github.com/8BitStone):
-* [@cableTiger](https://github.com/cableTiger):
-
-## Montag 06. Mai 2019
+## Montag 20. Mai 2019
 **Thema:** 
 
 **Teilnehmer:** TBD
@@ -33,8 +13,77 @@ Task6: 10/10
 * [@8BitStone](https://github.com/8BitStone):
 * [@cableTiger](https://github.com/cableTiger):
 
-## Freitag 03. Mai 2019
+## Freitag 17. Mai 2019
 **Thema:** 
+
+**Teilnehmer:** TBD
+
+**Kurzprotokoll:**
+
+**Beschluss und offene Taks:**
+* [@thetractor](https://github.com/thetractor):
+* [@YannisSchmutz](https://github.com/YannisSchmutz):
+* [@WTFisOssi](https://github.com/WTFisOssi):
+* [@21adrian1996](https://github.com/21adrian1996):
+* [@8BitStone](https://github.com/8BitStone):
+* [@cableTiger](https://github.com/cableTiger):
+
+## Mittwoch 15. Mai 2019
+**Thema:** Schulfrei
+
+## Montag 12. Mai 2019
+**Thema:** Weiterarbeit Sprint 1
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+Nach dem heutigen Daily haben wir festgestellt, dass [@thetractor](https://github.com/thetractor), [@WTFisOssi](https://github.com/WTFisOssi), [@8BitStone](https://github.com/8BitStone) und [@21adrian1996](https://github.com/21adrian1996) sehr ähnliche Tasks haben, die besser gemeinsam gelößt werden sollten.
+Deshalb haben wir uns entschieden, diese soweit möglich gemeinsam zu erledigen bis am Freitag.
+Die anderen Task sind soweit klar und zum grösstenteil abgeschlossen, oder kurz vor Abschluss.
+
+**Beschluss und offene Taks:**
+Gemäss Sprint-Planing
+
+## Freitag 10. Mai 2019
+**Thema:** Weiterarbeit Sprint 1
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+Wir haben am Daily festgestellt, dass noch nicht alle mit Ihren Tasks begonnen haben, da die Einarbeit in Vaadin für die Meisten länger gedauert hat, als geplant. Jedoch waren weiterhin alle sicher, dass die im Sprint 1 zu erledigenden Arbeiten durchgeführt werden können.
+
+**Beschluss und offene Taks:**
+Gemäss Sprint-Planing
+
+## Mittwoch 08. Mai 2019
+**Thema:** Sprint 1 und Rückmeldung
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+Heute haben wir mit dem Sprint 1 gestartet.
+Zudem haben wir die Rückmeldung zu Task 5 und 6 erhalten:
+Task5: 8/10
+* Komponentendiagramm und Klassendiagramm noch zu high-level, aber sonst gut
+Task6: 10/10
+* Sehr gut!
+
+**Beschluss und offene Taks:**
+Gemäss Sprint-Planing
+
+## Montag 06. Mai 2019
+**Thema:** Präsentation von Task 5 und Task 6
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+Heute haben wir die erarbeiteten Inhalte Task 5 und 6 der Klasse präsentiert.
+
+**Beschluss und offene Taks:**
+Aktuell Keine
+
+## Freitag 03. Mai 2019
+**Thema:** Umsetzung Task 5 und 6
 
 **Teilnehmer:** alle
 
@@ -53,7 +102,7 @@ Verbesserungspotenzial: Lebensbalken Sequenzdia, Assotiationen sind nicht zwangs
 * [@cableTiger](https://github.com/cableTiger): keine
 
 ## Mittwoch 01. Mai 2019
-**Thema:** 
+**Thema:** Planing Task 5 und 6
 
 **Teilnehmer:** alle
 
