@@ -35,23 +35,28 @@
 
 **Kurzprotokoll:**
 
-**_Review_**
+_Review_
+
 Heute haben wir das Review mit dem PO durchgeführt. Dabei konnten wir alle Tasks im Sprint 1 abschliessen und die Demo erfolgreich zeigen. Zudem haben wir mit dem PO einige Details zur Implementierung besprochen.
 
-**_Retro_**
-Nach dem Review haben wir eine kurze Sprint Retro durchgeführt. Dabei ergaben sich die folgenden Verbesserungen:
+_Retro_
 
-_Die Zuweisung der Tasks, sowie deren Stand ist nicht immer klar, da das Excel nicht dem gewünschten Planungstool entspricht_
-_Die Kommunikation per WhatsApp ist mühsam und generiert viel Zusatzaufwand_
-Neu verwenden wir für die Sprintplanung Asana, da dies für die Zuweisung, sowie die Kommunikation in den Tasks einfacher und für uns verständlicher ist.
+Nach dem Review haben wir eine kurze Sprint Retro durchgeführt. 
+Dabei ergaben sich die folgenden Kritiken:
 
-_Viele Infos gehen im Workflow verloren oder erreichen die Teammmitglieder nicht pünktlich_
-Austausch mit anderen Teammitglieder über Erkenntnisse
-  - Monatag Zeit blocken
-  - Zweiergruppen bilden fürs Pairprogramming, diesen themenverwandte Task zuweisen
-  - Nach Sprintplaning entscheidet die 2-Gruppe gemeinsam über Umsetzung, bevor die Realisierung startet
+* Die Zuweisung der Tasks, sowie deren Stand ist nicht immer klar, da das Excel nicht dem gewünschten Planungstool entspricht
+* Die Kommunikation per WhatsApp ist mühsam und generiert viel Zusatzaufwand
+* Viele Infos gehen im Workflow verloren oder erreichen die Teammmitglieder nicht pünktlich
 
-**_Planing_**
+Deshalb haben wir die folgenden Veränderungen eingeführt:
+* Neu verwenden wir für die Sprintplanung Asana, da dies für die Zuweisung, sowie die Kommunikation in den Tasks einfacher und für uns verständlicher ist.
+* Austausch mit anderen Teammitglieder über Erkenntnisse
+  ** Monatag Zeit blocken
+  ** Zweiergruppen bilden fürs Pairprogramming, diesen themenverwandte Task zuweisen
+  *** Nach Sprintplaning entscheidet die 2-Gruppe gemeinsam über Umsetzung, bevor die Realisierung startet
+
+_Planing_
+
 Anschliessend haben wir gemeinsam das Sprintplaning durchgeführt. Dabei haben wir drei Thematiken definiert (Ziele definieren, Rückfragen stellen, Userführung/GUI) und für jede Thematik zwei Personen bestummen, welche die dazugehörige User-Story umsetzten.
 
 **Beschluss und offene Taks:**
