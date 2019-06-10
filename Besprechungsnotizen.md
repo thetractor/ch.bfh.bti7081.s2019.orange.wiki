@@ -1,17 +1,85 @@
-## Mittwoch 22. Mai 2019
+## Mittwoch 12. Juni 2019
+**Thema:** Präsentation unserer Arbeit vor der Klasse
+
+## Montag 10. Juni 2019
+**Thema:** Schulfrei (Pfingstmontag)
+
+## Freitag 07. Juni 2019
+**Thema:** Sprint 3
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+
+Da wir heute am Nachmittag zwei Prüfungen haben, haben wir uns geeinigt, noch dem Daily die Zeit für die Prüfungsvorbereitung zu verwenden und die verlorenen 2 Stunden am Wochenende nachzuarbeiten. Aufgrund der offen Tasks sehen wir in dieser Entscheidung kein Problem.
+
+**Beschluss und offene Taks:** Gemäss Asana
+
+## Mittwoch 05. Juni 2019
+**Thema:** WEiterarbeit Sprint 3
+
+**Beschluss und offene Taks:** Gemäss Asana
+
+## Montag 03. Juni 2019
+**Thema:** Sprint 2 Ende und Sprint 3 Planing
+
+**Teilnehmer:** Sprint Review, Retro und Besprechung Task 8
+
+**Kurzprotokoll:**
+
+Heute haben wir zuerst das Sprint Review gemacht und im Anschluss daran den Task 8 besprochen:
+Task8: 8/10
+* Klassendiagram mit MongoDB erweitern
+* getAll() nicht public
+* setId() nicht public/ nochmal kapseln
+
+_Retro_
+Zudem haben wir heute die Sprint-Reto durchgeführt:
+* Guter Sprint (vaadin jetzt klar)
+* pair Programming gut
+* für unsere Ansprüche war Planung gut (Asana hat sich bewährt)
+Der einzige negative Punkt, haben wir in Bezug auf die detailiertheit unserer Planung gefunden:
+* für grössere Projekte wäre eine solche Planung nicht detailliert genug, für unsere Anforderungen war sie in Ordnung
+
+
+**Beschluss und offene Taks:** Gemäss Asana
+
+## Freitag 31. Mai 2019
+**Thema:** Schulfrei (Auffahrt)
+
+## Mittwoch 29. Mai 2019
+**Thema:** Schulfrei (Sporttag)
+
+## Montag 27. Mai 2019
 **Thema:** Weiterarbeit Sprint 2
 
 **Teilnehmer:** TBD
 
 **Kurzprotokoll:**
 
-**Beschluss und offene Taks:**
-* [@thetractor](https://github.com/thetractor):
-* [@YannisSchmutz](https://github.com/YannisSchmutz):
-* [@WTFisOssi](https://github.com/WTFisOssi):
-* [@21adrian1996](https://github.com/21adrian1996):
-* [@8BitStone](https://github.com/8BitStone):
-* [@cableTiger](https://github.com/cableTiger):
+**Beschluss und offene Taks:** Gemäss Asana
+
+
+## Freitag 24. Mai 2019
+**Thema:** Weiterarbeit Sprint 2
+
+**Teilnehmer:** TBD
+
+**Kurzprotokoll:**
+
+**Beschluss und offene Taks:** Gemäss Asana
+
+
+## Mittwoch 22. Mai 2019
+**Thema:** Weiterarbeit Sprint 2
+
+**Teilnehmer:** alle
+
+**Kurzprotokoll:**
+
+Heute beim Daily haben wir festgestellt, dass wir die anderen Zweier-Teams besser über unserer Arbeit informieren müssen. Deshalb haben wir im Anschluss ans Daily ein kurzes Meeting gemacht, in welchem jede Gruppe kurz die vorgesehene Implementaion erklärt haben.
+
+**Beschluss und offene Taks:** Gemäss Asana
 
 ## Montag 20. Mai 2019
 **Thema:** Weiterarbeit Sprint 2
@@ -20,13 +88,9 @@
 
 **Kurzprotokoll:**
 
-**Beschluss und offene Taks:**
-* [@thetractor](https://github.com/thetractor):
-* [@YannisSchmutz](https://github.com/YannisSchmutz):
-* [@WTFisOssi](https://github.com/WTFisOssi):
-* [@21adrian1996](https://github.com/21adrian1996):
-* [@8BitStone](https://github.com/8BitStone):
-* [@cableTiger](https://github.com/cableTiger):
+Heute haben wir nach dem Daily nochmal das Planing geprüft und uns anschliessend in den definierten Zweierteams zusammengesetzt und die Tasks detailiert. Anschliessend haben wir begonnen, uns in den Teams auf die Implementation zu einigen.
+
+**Beschluss und offene Taks:** Gemäss Asana
 
 ## Freitag 17. Mai 2019
 **Thema:** Sprint 1 Review und Sprint 2 Planing
