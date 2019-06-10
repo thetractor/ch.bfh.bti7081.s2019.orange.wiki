@@ -16,7 +16,7 @@ Da wir heute am Nachmittag zwei Prüfungen haben, haben wir uns geeinigt, noch d
 **Beschluss und offene Taks:** Gemäss Asana
 
 ## Mittwoch 05. Juni 2019
-**Thema:** WEiterarbeit Sprint 3
+**Thema:** Weiterarbeit Sprint 3
 
 **Beschluss und offene Taks:** Gemäss Asana
 
@@ -34,6 +34,7 @@ Task8: 8/10
 * setId() nicht public/ nochmal kapseln
 
 _Retro_
+
 Zudem haben wir heute die Sprint-Reto durchgeführt:
 * Guter Sprint (vaadin jetzt klar)
 * pair Programming gut
@@ -53,19 +54,11 @@ Der einzige negative Punkt, haben wir in Bezug auf die detailiertheit unserer Pl
 ## Montag 27. Mai 2019
 **Thema:** Weiterarbeit Sprint 2
 
-**Teilnehmer:** TBD
-
-**Kurzprotokoll:**
-
 **Beschluss und offene Taks:** Gemäss Asana
 
 
 ## Freitag 24. Mai 2019
 **Thema:** Weiterarbeit Sprint 2
-
-**Teilnehmer:** TBD
-
-**Kurzprotokoll:**
 
 **Beschluss und offene Taks:** Gemäss Asana
 
@@ -99,11 +92,9 @@ Heute haben wir nach dem Daily nochmal das Planing geprüft und uns anschliessen
 
 **Kurzprotokoll:**
 
-
 _Review_
 
 Heute haben wir das Review mit dem PO durchgeführt. Dabei konnten wir alle Tasks im Sprint 1 abschliessen und die Demo erfolgreich zeigen. Zudem haben wir mit dem PO einige Details zur Implementierung besprochen.
-
 
 _Retro_
 
