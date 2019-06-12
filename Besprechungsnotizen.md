@@ -1,6 +1,9 @@
 ## Mittwoch 12. Juni 2019
 **Thema:** Präsentation unserer Arbeit vor der Klasse
 
+**Taskliste im Asana:** 
+![Asana Tasks](https://raw.githubusercontent.com/thetractor/ch.bfh.bti7081.s2019.orange/develop/doc/task8/screenshot_asana_tasks.png)
+
 ## Montag 10. Juni 2019
 **Thema:** Schulfrei (Pfingstmontag)
 
